@@ -65,6 +65,9 @@ def reset_world(): #객체를 생성
 
     zombie = Zombie()
     world.append(zombie)
+
+    balls = [Ball() for i in range(20)]
+    world += balls
     '''
     #객체를 생성
     global grass
