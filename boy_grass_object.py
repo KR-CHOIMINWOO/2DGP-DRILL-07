@@ -61,7 +61,7 @@ class Big_Ball:
         image_height = self.image.h
         self.image.clip_draw(0,0,image_width,image_height,self.x,self.y)
     def update(self):
-        self.dy = random.randrange(1,10)
+        self.dy = random.randrange(10,20)
         if self.y > 70:
             self.y -= self.dy
         else:
@@ -94,10 +94,13 @@ def reset_world(): #객체를 생성
     zombie = Zombie()
     world.append(zombie)
 
-    small_balls = [Small_Ball() for i in range(10)]
+    a = random.randint(0,20)
+    b = 20 - a
+
+    small_balls = [Small_Ball() for i in range(a)]
     world += small_balls
 
-    big_balls = [Big_Ball() for i in range(10)]
+    big_balls = [Big_Ball() for i in range(b)]
     world += big_balls
     '''
     #객체를 생성
