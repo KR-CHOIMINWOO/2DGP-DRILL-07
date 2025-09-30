@@ -132,5 +132,4 @@ while running:
     render_world()#객체들의 현재 상태를 그린다.
     delay(0.05)
 
-
 close_canvas()
