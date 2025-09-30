@@ -46,8 +46,9 @@ class Small_Ball:
         image_height = self.image.h
         self.image.clip_draw(0,0,image_width,image_height,self.x,self.y)
     def update(self):
+        self.dy = random.randrange(1,10)
         if self.y > 70:
-            self.y -= 5
+            self.y -= self.dy
         else:
             pass
 
