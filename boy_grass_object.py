@@ -51,6 +51,7 @@ class Small_Ball:
             self.y -= self.dy
         else:
             pass
+class Big_Ball:
 
 def handle_events():
     global running
@@ -79,8 +80,11 @@ def reset_world(): #객체를 생성
     zombie = Zombie()
     world.append(zombie)
 
-    balls = [Small_Ball() for i in range(10)]
-    world += balls
+    small_balls = [Small_Ball() for i in range(10)]
+    world += small_balls
+
+    big_balls = [Big_Ball() for i in range(10)]
+    world += big_balls
     '''
     #객체를 생성
     global grass
