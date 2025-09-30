@@ -46,12 +46,26 @@ class Small_Ball:
         image_height = self.image.h
         self.image.clip_draw(0,0,image_width,image_height,self.x,self.y)
     def update(self):
-        self.dy = random.randrange(1,10)
+        self.dy = random.randrange(10,20)
         if self.y > 70:
             self.y -= self.dy
         else:
             pass
 class Big_Ball:
+    def __init__(self):
+        self.x = random.randrange(100,700)
+        self.y = 599
+        self.image = load_image('ball41x41.png')
+    def draw(self):
+        image_width = self.image.w
+        image_height = self.image.h
+        self.image.clip_draw(0,0,image_width,image_height,self.x,self.y)
+    def update(self):
+        self.dy = random.randrange(1,10)
+        if self.y > 70:
+            self.y -= self.dy
+        else:
+            pass
 
 def handle_events():
     global running
