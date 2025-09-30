@@ -114,7 +114,6 @@ def reset_world(): #객체를 생성
     zombie = Zombie()
     '''
     pass
-
 reset_world()
 
 def update_world():
