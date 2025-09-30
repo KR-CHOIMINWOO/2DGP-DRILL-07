@@ -36,7 +36,11 @@ class Zombie:
     def update(self):
         self.frame = (self.frame +1) % 10
         self.x += 5
-class Ball:
+class Small_Ball:
+    def __init__(self):
+        self.x = random.randrange(100,700)
+        self.y = 599
+        self.image = load_image('ball21x21.png')
     pass
 
 def handle_events():
@@ -66,7 +70,7 @@ def reset_world(): #객체를 생성
     zombie = Zombie()
     world.append(zombie)
 
-    balls = [Ball() for i in range(20)]
+    balls = [Small_Ball() for i in range(10)]
     world += balls
     '''
     #객체를 생성
