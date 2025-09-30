@@ -36,6 +36,8 @@ class Zombie:
     def update(self):
         self.frame = (self.frame +1) % 10
         self.x += 5
+class Ball:
+    pass
 
 def handle_events():
     global running
